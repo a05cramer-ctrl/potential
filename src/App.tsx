@@ -247,7 +247,7 @@ function App() {
         <div className="buttons">
           <a href="https://x.com/POTENTIAL_devv" className="btn btn-primary" target="_blank" rel="noopener noreferrer">Twitter</a>
           <button className="btn btn-secondary" onClick={() => {
-            navigator.clipboard.writeText('4uJAHZFFp5CMtZrGaeHh5aCKefKc4MPmooL6YsDypump')
+            navigator.clipboard.writeText('F7qHCmNRULMtAVzbxbRzfCsThiAaFTKMm2GpMH5Npump')
             const el = document.querySelector('.copy-btn-text')
             if (el) {
               el.textContent = 'Copied!'
